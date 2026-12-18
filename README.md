@@ -92,19 +92,21 @@ The assessment requires use of the Code0 VS Code extension. Use Code0 while deve
 | 2. React form/UI | [Fill in what you actually asked] | [Fill in tests/review you performed] | [Actual outcome] |
 | 3. Validation and errors | [Fill in what you actually asked] | [Fill in tests/review you performed] | [Actual outcome] |
 | 4. Debugging | [Optional: actual prompt] | [How you verified the fix] | [Actual outcome] |
-| 5. README/testing | [Optional: actual prompt] | [What you checked] | [Actual ## Screenshots
+| 5. README/testing | [Optional: actual prompt] | [What you checked] | [Actual outcome] |
+
+## Screenshots
 
 ### Login Page
 ![Login Page](screenshots/signin.png)
 
 ### Signup Page
-![Signup Page](screenshots/create%20acc.png)
+![Signup Page](screenshots/createacc.png)
 
 ### Dashboard
 ![Dashboard](screenshots/overview.png)
 
 ### Add Application
-![Add Application](screenshots/addapplication.png)
+![Add Application](screenshots/add%20application.png)
 
 ### Edit Application
 ![Edit Application](screenshots/edit.png)
