@@ -92,10 +92,22 @@ The assessment requires use of the Code0 VS Code extension. Use Code0 while deve
 | 2. React form/UI | [Fill in what you actually asked] | [Fill in tests/review you performed] | [Actual outcome] |
 | 3. Validation and errors | [Fill in what you actually asked] | [Fill in tests/review you performed] | [Actual outcome] |
 | 4. Debugging | [Optional: actual prompt] | [How you verified the fix] | [Actual outcome] |
-| 5. README/testing | [Optional: actual prompt] | [What you checked] | [Actual outcome] |
+| 5. README/testing | [Optional: actual prompt] | [What you checked] | [Actual ## Screenshots
 
-## Screenshots / demo
-Add screenshots or a short screen recording here after running and testing the application.
+### Login Page
+![Login Page](screenshots/signin.png)
+
+### Signup Page
+![Signup Page](screenshots/create%20acc.png)
+
+### Dashboard
+![Dashboard](screenshots/overview.png)
+
+### Add Application
+![Add Application](screenshots/addapplication.png)
+
+### Edit Application
+![Edit Application](screenshots/edit.png)
 
 ## Known limitations
 - JWT is stored in browser localStorage for this assessment build. For a production deployment, consider secure, HTTP-only cookies and a stronger session strategy.
